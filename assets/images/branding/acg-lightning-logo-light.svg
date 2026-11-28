@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 94" role="img" aria-labelledby="title description">
+  <title id="title">ACG Lightning</title>
+  <desc id="description">A champagne monogram beside the ACG Lightning wordmark.</desc>
+  <g fill="none" stroke="#d9b779" stroke-width="3.4" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M10 70 29 24l19 46M18 51h22"/>
+    <path d="M88 32c-6-6-12-8-18-6-12 3-17 14-17 23 0 10 6 20 17 22 7 1 13-1 18-6"/>
+    <path d="M128 31c-6-6-13-8-20-5-10 4-15 14-15 23 0 10 5 19 15 22 7 2 14 0 20-6V52h-15"/>
+  </g>
+  <text x="164" y="53" fill="#f7f5f0" font-family="Georgia,'Times New Roman',serif" font-size="39" letter-spacing="5">ACG</text>
+  <path d="M164 64h201" stroke="#d9b779" stroke-width="1"/>
+  <text x="165" y="80" fill="#c8c4bb" font-family="Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="5.1">LIGHTNING</text>
+</svg>

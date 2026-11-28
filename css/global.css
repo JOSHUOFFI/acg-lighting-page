@@ -1,0 +1,20 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--charcoal);font-family:var(--sans);font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:4px}.skip-link{position:absolute;left:-999px;top:8px;background:#fff;padding:10px;z-index:20}.skip-link:focus{left:8px}.eyebrow{font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#81775f;margin:0 0 19px}.eyebrow.light{color:var(--gold)}h1,h2,h3,p{margin-top:0}h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.035em;line-height:1.08}h1{font-size:clamp(48px,7vw,92px)}h2{font-size:clamp(38px,5vw,64px)}h1 em,h2 em{font-weight:400;color:#a28d66} .light-link{color:white}.section{max-width:var(--page);margin:auto;padding:120px var(--gutter)}
+
+.page-loader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:var(--page-bg);color:var(--text-primary);pointer-events:none}
+.page-loader[hidden]{display:none}
+.loader-logo{width:min(270px,72vw);height:auto}
+.loader-indicator{width:44px;height:2px;overflow:hidden;background:var(--border-color);position:relative}
+.loader-indicator::after{content:"";position:absolute;inset:0;background:var(--gold);transform:translateX(-100%);animation:loader-sweep 1.2s ease-in-out infinite}
+.loader-label{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--text-secondary)}
+@keyframes loader-sweep{to{transform:translateX(100%)}}
+.button:disabled{cursor:wait;opacity:.82;transform:none}
+.button-spinner{width:15px;height:15px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:button-spin .7s linear infinite}
+@keyframes button-spin{to{transform:rotate(360deg)}}
+.form-note[data-state="error"]{color:#a63d34}
+.form-note[data-state="info"]{color:var(--text-primary)}
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:page-out .12s ease both}
+::view-transition-new(root){animation:page-in .18s ease both}
+@keyframes page-out{to{opacity:.82}}
+@keyframes page-in{from{opacity:.82}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.loader-indicator::after,.button-spinner{animation:none}.button-spinner{border-right-color:currentColor}::view-transition-old(root),::view-transition-new(root){animation:none}}

@@ -1,0 +1,14 @@
+{
+  "notice": "All products, names, images, and prices are illustrative demonstrations only. Prices are not verified ACG Lightning retail prices and should be replaced with approved business data.",
+  "currency": "NGN",
+  "products": [
+    {"name":"Aurelia Crystal Chandelier","category":"Chandeliers","price":285000,"image":"assets/images/products/chandelier-crystal.webp"},
+    {"name":"Forma Brass Pendant","category":"Pendant Lights","price":68000,"image":"assets/images/categories/pendant-lights.webp"},
+    {"name":"Halo Recessed Ceiling Light","category":"Ceiling Lights","price":42000,"image":"assets/images/categories/ceiling-lights.webp"},
+    {"name":"Warm Glow LED Bulb · 9W","category":"LED Bulbs","price":4500,"image":"assets/images/products/led-bulb.webp"},
+    {"name":"Ambient LED Strip · 5m","category":"Rope & Strip Lights","price":18500,"image":"assets/images/categories/led-strip-lighting.webp"},
+    {"name":"Arc Wall Sconce","category":"Wall Lights","price":32000,"image":"assets/images/products/wall-sconce.webp"},
+    {"name":"Luma Switch & Socket Set","category":"Electrical Accessories","price":12500,"image":"assets/images/products/switch-socket.webp"},
+    {"name":"Courtyard Outdoor Lantern","category":"Outdoor Lighting","price":56000,"image":"assets/images/categories/outdoor-lighting.webp"}
+  ]
+}
